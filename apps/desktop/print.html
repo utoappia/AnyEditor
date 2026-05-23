@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AnyEditor Print</title>
+  <style>
+    /* @page size: auto — Chromium's print engine uses the size of each
+       printed element to determine the paper size for that page. We
+       render each PDF page to a <canvas> matching its actual width +
+       height in CSS pixels, so the print engine fits each page to
+       paper at 100%. */
+    @page { size: auto; margin: 0; }
+    html, body { margin: 0; padding: 0; background: white; }
+    body { display: block; }
+    canvas {
+      display: block;
+      margin: 0;
+      padding: 0;
+      page-break-after: always;
+      background: white;
+    }
+    canvas:last-child { page-break-after: auto; }
+  </style>
+</head>
+<body>
+  <script type="module" src="./src/renderer/print/index.ts"></script>
+</body>
+</html>

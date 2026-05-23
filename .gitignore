@@ -1,0 +1,27 @@
+node_modules/
+dist/
+out/
+.vite/
+.DS_Store
+*.log
+.env
+.env.local
+pdf20examples/
+.claude/
+
+# Local-only spec corpus and test files — not for distribution
+specs/
+acrobatScreenshots/
+asymptote/
+edgebreaker/
+libPRC/
+pdfium/
+cdp-*.js
+search-test.pdf
+stamp-link-test-*.png
+
+# Test PDF fixtures we use during development
+test-*.pdf
+apps/desktop/test-*.pdf
+apps/desktop/PDF_Specifications.pdf
+apps/desktop/public/

@@ -1,0 +1,9 @@
+/* Tab-renderer overrides on top of main.css. The App's
+   .app-container assumes a global toolbar at the top; in tab mode
+   we suppress that, so the content host fills the full window. */
+.app-container.tab-mode {
+  height: 100vh;
+}
+.app-container.tab-mode .tab-content-host {
+  height: 100%;
+}
